@@ -2449,6 +2449,18 @@
   gap: 0.3rem;
 }
 
+.partnerBadge {
+  justify-self: start;
+  margin: 0.25rem 0 0.35rem;
+  padding: 0.25rem 0.5rem;
+  background: #0c1114;
+  color: #dbeefa;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .partnerName {
   color: #0c1114;
   font-size: clamp(2rem, 3vw, 3.2rem);

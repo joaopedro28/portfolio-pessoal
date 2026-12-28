@@ -19,6 +19,7 @@ export type Agency = {
   logoAlt: string;
   summary: string;
   platforms: string[];
+  isEmployer?: boolean;
 };
 
 export type ProjectKind = "store" | "landing-page";
@@ -48,7 +49,8 @@ export type PlatformSlug =
   | "wake"
   | "shopify"
   | "nuvemshop"
-  | "uappi";
+  | "uappi"
+  | "vtex";
 
 export type Platform = {
   slug: PlatformSlug;
@@ -122,6 +124,12 @@ const platformDefinitions: Platform[] = [
       "Lojas publicadas para marcas em crescimento, com ritmo ágil de entrega e ajustes contínuos de front-end.",
   },
   {
+    slug: "vtex",
+    name: "VTEX",
+    description:
+      "Lojas em VTEX FastStore, com seções sob medida e conteúdo editável pela equipe da loja.",
+  },
+  {
     slug: "uappi",
     name: "Uappi",
     description:
@@ -129,35 +137,18 @@ const platformDefinitions: Platform[] = [
   },
 ];
 
-export const metricItems: Metric[] = [
-  {
-    value: 6,
-    suffix: "+",
-    label: "anos de experiência em e-commerce",
-    caption:
-      "Atuação em sustentação, implementação, redesign e evolução contínua de lojas virtuais.",
-  },
-  {
-    value: 28,
-    label: "projetos publicados nesta seleção",
-    caption:
-      "Recorte real de lojas e landing pages entregues em parceria com agências de e-commerce.",
-  },
-  {
-    value: 5,
-    label: "agências parceiras nesta vitrine",
-    caption:
-      "Parcerias recorrentes com times que precisam de apoio técnico forte no front-end.",
-  },
-  {
-    value: 5,
-    label: "plataformas representadas",
-    caption:
-      "Projetos publicados em Olist, Wake, Shopify, NuvemShop e Uappi.",
-  },
-];
-
 export const agencies: Agency[] = [
+  {
+    slug: "universo-ecommerce",
+    name: "Universo E-commerce",
+    website: "https://www.universoecommerce.com.br",
+    logo: "/agencies/universo-ecommerce.png",
+    logoAlt: "Logo da Universo E-commerce",
+    summary:
+      "Agência de marketing de performance, relacionamento com o cliente e dados para e-commerce, onde sou desenvolvedor sênior.",
+    platforms: ["Shopify", "NuvemShop"],
+    isEmployer: true,
+  },
   {
     slug: "mahara",
     name: "Mahara",
@@ -175,8 +166,8 @@ export const agencies: Agency[] = [
     logo: "/agencies/tec3ecommerce.png",
     logoAlt: "Marca da Tec3ecommerce",
     summary:
-      "Operação digital focada em implementação e evolução de lojas virtuais, com repertório forte em Olist e NuvemShop.",
-    platforms: ["Olist", "NuvemShop"],
+      "Operação digital focada em implementação e evolução de lojas virtuais, com repertório forte em Olist.",
+    platforms: ["Olist"],
   },
   {
     slug: "auaha",
@@ -196,7 +187,7 @@ export const agencies: Agency[] = [
     logoAlt: "Logo da TEC4U",
     summary:
       "Agência 360º especializada em e-commerce, marketing digital e desenvolvimento web para marcas em crescimento.",
-    platforms: ["NuvemShop", "Uappi"],
+    platforms: ["NuvemShop", "VTEX", "Uappi"],
   },
   {
     slug: "orbit",
@@ -207,22 +198,61 @@ export const agencies: Agency[] = [
     summary:
       "Agência parceira voltada a mídia e performance para operações de e-commerce, aqui representada com identidade local estável.",
     platforms: ["Olist", "Shopify"],
-  }
+  },
 ];
 
 export const projects: Project[] = [
   {
-    slug: "paisano-brew-co",
-    name: "Paisano Brew Co",
-    website: "https://paisanobrew.co",
-    platform: "Olist",
-    agencySlug: "auaha",
-    image: "/projects/sites/paisano-brew.png",
-    imageAlt: "Preview do site Paisano Brew Co",
+    slug: "morango-brasil",
+    name: "Morango Brasil",
+    website: "https://www.morangobrasil.com.br",
+    platform: "Shopify",
+    agencySlug: "universo-ecommerce",
+    image: "/projects/sites/morango-brasil.png",
+    imageAlt: "Preview do site Morango Brasil",
+    kind: "store",
+    featuredOnHome: true,
+    summary:
+      "Migração da loja da Morango Brasil da Olist para a Shopify, desenvolvida pela Universo E-commerce.",
+  },
+  {
+    slug: "lolja",
+    name: "Lolja",
+    website: "https://www.lolja.com.br",
+    platform: "NuvemShop",
+    agencySlug: "universo-ecommerce",
+    image: "/projects/sites/lolja.png",
+    imageAlt: "Preview do site Lolja",
+    kind: "store",
+    featuredOnHome: true,
+    summary:
+      "Migração do layout da Lolja da Olist para a NuvemShop, desenvolvida pela Universo E-commerce.",
+  },
+  {
+    slug: "cycles-nutrition",
+    name: "Cycles Nutrition",
+    website: "https://www.cyclesnutrition.com.br",
+    platform: "NuvemShop",
+    agencySlug: "universo-ecommerce",
+    image: "/projects/sites/cycles-nutrition.png",
+    imageAlt: "Preview do site Cycles Nutrition",
     kind: "store",
     featuredOnHome: false,
     summary:
-      "Loja publicada em Olist para a Paisano Brew Co, entregue em parceria com a Auaha.",
+      "Migração da loja da Cycles Nutrition da VTEX para a NuvemShop, desenvolvida pela Universo E-commerce.",
+  },
+  {
+    slug: "lojas-kikos",
+    name: "Lojas Kikos",
+    website: "https://www.lojaskikos.com.br",
+    platform: "VTEX",
+    agencySlug: "TEC4U",
+    image: "/projects/sites/lojas-kikos.png",
+    imageAlt: "Preview do site Lojas Kikos",
+    kind: "store",
+    featuredOnHome: true,
+    summary:
+      "Loja publicada em VTEX FastStore para a Lojas Kikos, entregue em parceria com a TEC4U.",
   },
   {
     slug: "coisas-da-lu-sigaud",
@@ -238,32 +268,6 @@ export const projects: Project[] = [
       "Loja publicada em Olist para a Coisas da Lu Sigaud, entregue em parceria com a Auaha.",
   },
   {
-    slug: "karla-vivian-atelier",
-    name: "Karla Vivian Atelier",
-    website: "https://www.karlavivianatelier.com.br",
-    platform: "Olist",
-    agencySlug: "auaha",
-    image: "/projects/sites/karla-vivian-atelier.png",
-    imageAlt: "Preview do site Karla Vivian Atelier",
-    kind: "store",
-    featuredOnHome: true,
-    summary:
-      "Loja publicada em Olist para o atelier Karla Vivian, entregue em parceria com a Auaha.",
-  },
-  {
-    slug: "xploud-sport",
-    name: "Xploud Sport",
-    website: "https://www.xploudsport.com.br",
-    platform: "Olist",
-    agencySlug: "auaha",
-    image: "/projects/sites/xploud-sport.png",
-    imageAlt: "Preview do site Xploud Sport",
-    kind: "store",
-    featuredOnHome: false,
-    summary:
-      "Loja publicada em Olist para a Xploud Sport, entregue em parceria com a Auaha.",
-  },
-  {
     slug: "rede-rosario",
     name: "Rede Rosário",
     website: "https://www.rederosario.com.br",
@@ -277,16 +281,17 @@ export const projects: Project[] = [
       "Loja publicada em NuvemShop para a Rede Rosário, entregue em parceria com a Auaha.",
   },
   {
-    slug: "iron-bag",
-    name: "Iron Bag",
-    website: "https://www.ironbag.com.br",
-    platform: "NuvemShop",
-    image: "/projects/sites/iron-bag.png",
-    imageAlt: "Preview do site Iron Bag",
+    slug: "karla-vivian-atelier",
+    name: "Karla Vivian Atelier",
+    website: "https://www.karlavivianatelier.com.br",
+    platform: "Olist",
+    agencySlug: "auaha",
+    image: "/projects/sites/karla-vivian-atelier.png",
+    imageAlt: "Preview do site Karla Vivian Atelier",
     kind: "store",
-    featuredOnHome: false,
+    featuredOnHome: true,
     summary:
-      "Loja publicada em NuvemShop para a Iron Bag, desenvolvida sem vínculo com agência parceira.",
+      "Loja publicada em Olist para o atelier Karla Vivian, entregue em parceria com a Auaha.",
   },
   {
     slug: "indauto",
@@ -341,32 +346,6 @@ export const projects: Project[] = [
       "Loja publicada em Olist para a Abu Dhabi Professional, entregue em parceria com a Tec3ecommerce.",
   },
   {
-    slug: "salty-vibe",
-    name: "Salty Vibe",
-    website: "https://www.saltyvibe.com.br",
-    platform: "Olist",
-    agencySlug: "tec3ecommerce",
-    image: "/projects/sites/salty-vibe.png",
-    imageAlt: "Preview do site Salty Vibe",
-    kind: "store",
-    featuredOnHome: false,
-    summary:
-      "Loja publicada em Olist para a Salty Vibe, entregue em parceria com a Tec3ecommerce.",
-  },
-  {
-    slug: "subliarte-sublimacao",
-    name: "SubliArte Sublimação",
-    website: "https://www.subliartesublimacao.com.br",
-    platform: "NuvemShop",
-    agencySlug: "tec3ecommerce",
-    image: "/projects/sites/subliarte-sublimacao.png",
-    imageAlt: "Preview do site SubliArte Sublimação",
-    kind: "store",
-    featuredOnHome: true,
-    summary:
-      "Loja publicada em NuvemShop para a SubliArte Sublimação, entregue em parceria com a Tec3ecommerce.",
-  },
-  {
     slug: "midias2",
     name: "Mídias 2 Print",
     website: "https://www.midias2.com.br",
@@ -380,19 +359,6 @@ export const projects: Project[] = [
       "Loja publicada em Olist para a Mídias 2 Print, entregue em parceria com a Tec3ecommerce.",
   },
   {
-    slug: "use-ofelia",
-    name: "Use Ofélia",
-    website: "https://www.useofelia.com.br",
-    platform: "Olist",
-    agencySlug: "tec3ecommerce",
-    image: "/projects/sites/use-ofelia.png",
-    imageAlt: "Preview do site Use Ofélia",
-    kind: "store",
-    featuredOnHome: false,
-    summary:
-      "Loja publicada em Olist para a Use Ofélia, entregue em parceria com a Tec3ecommerce.",
-  },
-  {
     slug: "4music",
     name: "4Music",
     website: "https://www.4music.com.br",
@@ -404,19 +370,6 @@ export const projects: Project[] = [
     featuredOnHome: false,
     summary:
       "Loja publicada em Olist para a 4Music, entregue em parceria com a Mahara.",
-  },
-  {
-    slug: "flexpop",
-    name: "FlexPop",
-    website: "https://www.flexpop.com.br",
-    platform: "Olist",
-    agencySlug: "mahara",
-    image: "/projects/sites/flexpop.png",
-    imageAlt: "Preview do site FlexPop",
-    kind: "store",
-    featuredOnHome: false,
-    summary:
-      "Loja publicada em Olist para a FlexPop, entregue em parceria com a Mahara.",
   },
   {
     slug: "musky-parfum",
@@ -443,19 +396,6 @@ export const projects: Project[] = [
     featuredOnHome: true,
     summary:
       "Loja publicada em Olist para a Nous Joalheria, entregue em parceria com a Mahara.",
-  },
-  {
-    slug: "ju-bochner",
-    name: "Ju Bochner",
-    website: "https://www.jubochner.com.br",
-    platform: "Olist",
-    agencySlug: "mahara",
-    image: "/projects/sites/ju-bochner.png",
-    imageAlt: "Preview do site Ju Bochner",
-    kind: "store",
-    featuredOnHome: false,
-    summary:
-      "Loja publicada em Olist para a Ju Bochner, entregue em parceria com a Mahara.",
   },
   {
     slug: "tramadas",
@@ -495,19 +435,6 @@ export const projects: Project[] = [
     featuredOnHome: false,
     summary:
       "Loja publicada em Olist para a Buccanes, entregue em parceria com a Mahara.",
-  },
-  {
-    slug: "doctors-first",
-    name: "Doctor's First",
-    website: "https://www.doctorsfirst.com.br",
-    platform: "NuvemShop",
-    agencySlug: "TEC4U",
-    image: "/projects/sites/doctors-first.png",
-    imageAlt: "Preview do site Doctor's First",
-    kind: "store",
-    featuredOnHome: false,
-    summary:
-      "Loja publicada em NuvemShop para a Doctor's First, entregue em parceria com a TEC4U.",
   },
   {
     slug: "cafe-com-deus-pai",
@@ -574,6 +501,138 @@ export const projects: Project[] = [
     summary:
       "Loja publicada em NuvemShop para a GBW Rio, entregue em parceria com a TEC4U.",
   },
+  {
+    slug: "doctors-pharmacy",
+    name: "Doctor's Pharmacy",
+    website: "https://www.doctorspharmacy.com.br",
+    platform: "NuvemShop",
+    agencySlug: "TEC4U",
+    image: "/projects/sites/doctors-pharmacy.png",
+    imageAlt: "Preview do site Doctor's Pharmacy",
+    kind: "store",
+    featuredOnHome: false,
+    summary:
+      "Loja publicada em NuvemShop para a Doctor's Pharmacy, entregue em parceria com a TEC4U.",
+  },
+  {
+    slug: "el-gato",
+    name: "El Gato",
+    website: "https://www.elgatostore.com.br",
+    platform: "NuvemShop",
+    agencySlug: "TEC4U",
+    image: "/projects/sites/el-gato.png",
+    imageAlt: "Preview do site El Gato",
+    kind: "store",
+    featuredOnHome: false,
+    summary:
+      "Loja publicada em NuvemShop para a El Gato, entregue em parceria com a TEC4U.",
+  },
+  {
+    slug: "soulbm",
+    name: "SoulBM",
+    website: "https://soulbm.com.br",
+    platform: "NuvemShop",
+    agencySlug: "TEC4U",
+    image: "/projects/sites/soulbm.png",
+    imageAlt: "Preview do site SoulBM",
+    kind: "store",
+    featuredOnHome: false,
+    summary:
+      "Loja publicada em NuvemShop para a SoulBM, entregue em parceria com a TEC4U.",
+  },
+  {
+    slug: "gabriela-papelaria",
+    name: "Gabriela Papelaria",
+    website: "https://www.gabrielapapelaria.com",
+    platform: "Olist",
+    agencySlug: "mahara",
+    image: "/projects/sites/gabriela-papelaria.png",
+    imageAlt: "Preview do site Gabriela Papelaria",
+    kind: "store",
+    featuredOnHome: false,
+    summary:
+      "Loja publicada em Olist para a Gabriela Papelaria, entregue em parceria com a Mahara.",
+  },
+  {
+    slug: "pietrix-3d",
+    name: "Pietrix 3D",
+    website: "https://www.pietrix3d.com.br",
+    platform: "Olist",
+    agencySlug: "mahara",
+    image: "/projects/sites/pietrix-3d.png",
+    imageAlt: "Preview do site Pietrix 3D",
+    kind: "store",
+    featuredOnHome: false,
+    summary:
+      "Loja publicada em Olist para a Pietrix 3D, entregue em parceria com a Mahara.",
+  },
+  {
+    slug: "mais-q-pneu",
+    name: "Mais Q Pneu",
+    website: "https://www.maisqpneu.com.br",
+    platform: "Olist",
+    agencySlug: "mahara",
+    image: "/projects/sites/mais-q-pneu.png",
+    imageAlt: "Preview do site Mais Q Pneu",
+    kind: "store",
+    featuredOnHome: false,
+    summary:
+      "Loja publicada em Olist para a Mais Q Pneu, entregue em parceria com a Mahara.",
+  },
+  {
+    slug: "marcia-morais",
+    name: "Marcia Morais",
+    website: "https://shop.marciamorais.com.br",
+    platform: "Olist",
+    agencySlug: "mahara",
+    image: "/projects/sites/marcia-morais.png",
+    imageAlt: "Preview do site Marcia Morais",
+    kind: "store",
+    featuredOnHome: false,
+    summary:
+      "Loja publicada em Olist para a Marcia Morais, entregue em parceria com a Mahara.",
+  },
+  {
+    slug: "manah-quadros",
+    name: "Manah Quadros",
+    website: "https://www.manahquadros.com.br",
+    platform: "Olist",
+    agencySlug: "tec3ecommerce",
+    image: "/projects/sites/manah-quadros.png",
+    imageAlt: "Preview do site Manah Quadros",
+    kind: "store",
+    featuredOnHome: false,
+    summary:
+      "Loja publicada em Olist para a Manah Quadros, entregue em parceria com a Tec3ecommerce.",
+  },
+];
+
+export const metricItems: Metric[] = [
+  {
+    value: 6,
+    suffix: "+",
+    label: "anos de experiência em e-commerce",
+    caption:
+      "Atuação em sustentação, implementação, redesign e evolução contínua de lojas virtuais.",
+  },
+  {
+    value: projects.length,
+    label: "projetos publicados nesta seleção",
+    caption:
+      "Recorte real de lojas e landing pages entregues em parceria com agências de e-commerce.",
+  },
+  {
+    value: agencies.length,
+    label: "agências nesta vitrine",
+    caption:
+      "Parcerias recorrentes com times que precisam de apoio técnico forte no front-end.",
+  },
+  {
+    value: platformDefinitions.length,
+    label: "plataformas representadas",
+    caption:
+      "Projetos publicados em Olist, Wake, Shopify, NuvemShop, VTEX e Uappi.",
+  },
 ];
 
 export const platforms: PlatformSummary[] = platformDefinitions.map((platform) => {
@@ -623,6 +682,10 @@ export function getProjectAgencyCreditText(
 
   if (project.agencyCreditText) {
     return project.agencyCreditText;
+  }
+
+  if (agency?.isEmployer) {
+    return `Desenvolvi este projeto pela ${agency.name}, com foco na implementação e entrega técnica.`;
   }
 
   if (agency) {

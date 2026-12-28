@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatedReveal } from "@/components/animated-reveal";
+import { NoBreakText } from "@/components/no-break-text";
 import { agencies } from "@/data/portfolio";
 import styles from "@/styles/portfolio.module.css";
 
@@ -12,8 +13,8 @@ export function AgenciesSection() {
           <span className={styles.sectionEyebrow}>04 / Parcerias</span>
           <h2>Times com quem<br />eu construí.</h2>
           <p>
-            Agências que atendi como freelancer antes da Universo, do layout
-            aprovado à loja publicada.
+            A Universo E-commerce, onde trabalho hoje, e as agências que atendi
+            como freelancer.
           </p>
         </AnimatedReveal>
 
@@ -32,8 +33,15 @@ export function AgenciesSection() {
                   />
                 </div>
                 <div className={styles.partnerCopy}>
-                  <h3 className={styles.partnerName}>{agency.name}</h3>
-                  <p className={styles.partnerSummary}>{agency.summary}</p>
+                  <h3 className={styles.partnerName}>
+                    <NoBreakText>{agency.name}</NoBreakText>
+                  </h3>
+                  {agency.isEmployer ? (
+                    <span className={styles.partnerBadge}>Onde trabalho hoje</span>
+                  ) : null}
+                  <p className={styles.partnerSummary}>
+                    <NoBreakText>{agency.summary}</NoBreakText>
+                  </p>
                 </div>
                 <span className={styles.partnerPlatforms}>{agency.platforms.join(" · ")}</span>
                 <span className={styles.partnerArrow} aria-hidden="true">↗</span>

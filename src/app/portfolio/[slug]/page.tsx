@@ -125,7 +125,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               <h1 className={styles.detailTitle}>{project.name}</h1>
               <p className={styles.detailLead}>{project.summary}</p>
               <p className={styles.detailSummary}>
-                {agency
+                {agency?.isEmployer
+                  ? `Projeto desenvolvido pela ${agency.name} e publicado em ${getHostnameLabel(project.website)}.`
+                  : agency
                   ? `Projeto entregue em parceria com ${agency.name} e publicado em ${getHostnameLabel(project.website)}.`
                   : `Projeto publicado em ${getHostnameLabel(project.website)}.`}
               </p>
@@ -182,7 +184,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 <p className={styles.detailSummary}>
                   A ficha leva para o site publicado e também permite continuar
                   {agency
-                    ? " a navegação pela mesma plataforma ou pela agência parceira."
+                    ? " a navegação pela mesma plataforma ou pela agência."
                     : " a navegação por outros projetos da mesma plataforma."}
                 </p>
                 <div className={styles.detailActions}>
@@ -207,7 +209,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                       href={`/parcerias/${agency.slug}`}
                       className={styles.buttonSecondary}
                     >
-                      Ver agência parceira
+                      Ver agência
                     </Link>
                   ) : null}
                 </div>

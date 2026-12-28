@@ -27,13 +27,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Portfólio | João Pedro",
     description:
-      "Lojas e landing pages desenvolvidas para operações reais em Olist, Wake, Shopify, NuvemShop e Uappi.",
+      "Lojas e landing pages desenvolvidas para operações reais em Olist, Wake, Shopify, NuvemShop, VTEX e Uappi.",
     url: "/portfolio",
   },
   twitter: {
     title: "Portfólio | João Pedro",
     description:
-      "Lojas e landing pages desenvolvidas para operações reais em Olist, Wake, Shopify, NuvemShop e Uappi.",
+      "Lojas e landing pages desenvolvidas para operações reais em Olist, Wake, Shopify, NuvemShop, VTEX e Uappi.",
   },
 };
 

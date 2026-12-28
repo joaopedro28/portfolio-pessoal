@@ -5,11 +5,11 @@ import { projects } from "@/data/portfolio";
 import styles from "@/styles/portfolio.module.css";
 
 const showcaseSlugs = [
-  "iron-bag",
+  "morango-brasil",
+  "lolja",
+  "lojas-kikos",
   "loja-kings",
-  "buccanes",
   "cafe-com-deus-pai",
-  "4music",
 ];
 
 export function PortfolioCtaSection() {

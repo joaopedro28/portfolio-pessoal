@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { NoBreakText } from "@/components/no-break-text";
 import { ProjectCard } from "@/components/project-card";
 import { SiteHeader } from "@/components/site-header";
 import {
@@ -80,12 +81,19 @@ export default async function PartnerPage({ params }: PartnerPageProps) {
             </div>
 
             <section className={styles.detailHero}>
-              <span className={styles.detailEyebrow}>Agência parceira</span>
-              <h1 className={styles.detailTitle}>{agency.name}</h1>
-              <p className={styles.detailLead}>{agency.summary}</p>
+              <span className={styles.detailEyebrow}>
+                {agency.isEmployer ? "Onde trabalho hoje" : "Agência parceira"}
+              </span>
+              <h1 className={styles.detailTitle}>
+                <NoBreakText>{agency.name}</NoBreakText>
+              </h1>
+              <p className={styles.detailLead}>
+                <NoBreakText>{agency.summary}</NoBreakText>
+              </p>
               <p className={styles.detailSummary}>
-                Esta parceria aparece nesta vitrine com entregas distribuídas
-                entre {agency.platforms.join(", ")}.
+                {agency.isEmployer
+                  ? `Projetos que desenvolvi pela agência, em ${agency.platforms.join(" e ")}.`
+                  : `Projetos desta parceria publicados em ${agency.platforms.join(", ")}.`}
               </p>
 
               <div className={styles.agencyHeroPanel}>
@@ -111,7 +119,9 @@ export default async function PartnerPage({ params }: PartnerPageProps) {
                     <div className={styles.detailFactItem}>
                       <dt className={styles.detailFactTerm}>Atuação</dt>
                       <dd className={styles.detailFactValue}>
-                        Implementação e entrega front-end freelancer
+                        {agency.isEmployer
+                          ? "Desenvolvedor sênior"
+                          : "Implementação e entrega front-end freelancer"}
                       </dd>
                     </div>
                     <div className={styles.detailFactItem}>
@@ -148,7 +158,7 @@ export default async function PartnerPage({ params }: PartnerPageProps) {
               <div className={styles.detailSectionHeading}>
                 <span className={styles.sectionEyebrow}>Projetos</span>
                 <h2 className={styles.detailSectionTitle}>
-                  Projetos publicados com {agency.name}
+                  Projetos publicados com <NoBreakText>{agency.name}</NoBreakText>
                 </h2>
               </div>
 
