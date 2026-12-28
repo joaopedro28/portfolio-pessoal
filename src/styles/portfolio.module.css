@@ -1922,10 +1922,17 @@
   grid-template-columns: minmax(8rem, 0.38fr) minmax(0, 1fr);
   align-items: start;
   gap: 1.5rem;
-  max-width: 42rem;
+  max-width: min(42rem, calc(100% - 3rem));
   margin-top: 2.5rem;
   padding-top: 1rem;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+@media (min-width: 1101px) and (max-width: 1279px) {
+  .heroNarrative {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
 }
 
 .heroRole {
@@ -2582,6 +2589,10 @@
 
   .heroCopy {
     padding-top: 1.5rem;
+  }
+
+  .heroNarrative {
+    max-width: 42rem;
   }
 
   .heroVisualWrap {
