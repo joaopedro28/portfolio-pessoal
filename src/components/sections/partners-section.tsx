@@ -10,10 +10,10 @@ export function AgenciesSection() {
       <div className={styles.container}>
         <AnimatedReveal className={styles.agenciesHeader}>
           <span className={styles.sectionEyebrow}>04 / Parcerias</span>
-          <h2>Times com quem<br />eu construo.</h2>
+          <h2>Times com quem<br />eu construí.</h2>
           <p>
-            Relações recorrentes com agências que precisam de consistência entre
-            o layout aprovado e a loja publicada.
+            Agências que atendi como freelancer antes da Universo, do layout
+            aprovado à loja publicada.
           </p>
         </AnimatedReveal>
 

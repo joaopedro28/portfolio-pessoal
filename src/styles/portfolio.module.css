@@ -2085,7 +2085,7 @@
 
 .heroSpecialties {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(8, auto);
   margin: 0;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   color: rgba(255, 255, 255, 0.52);
@@ -2104,6 +2104,10 @@
 
 .heroSpecialties span:last-child {
   border-right: 0;
+}
+
+.noBreak {
+  white-space: nowrap;
 }
 
 .section {
@@ -2567,6 +2571,10 @@
 }
 
 @media (max-width: 1100px) {
+  .heroSpecialties {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
   .heroGrid {
     grid-template-columns: 1fr;
     gap: 1.25rem;
@@ -2744,15 +2752,15 @@
   }
 
   .heroSpecialties {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     font-size: 0.48rem;
   }
 
-  .heroSpecialties span:nth-child(3) {
+  .heroSpecialties span:nth-child(even) {
     border-right: 0;
   }
 
-  .heroSpecialties span:nth-child(-n + 3) {
+  .heroSpecialties span:nth-child(-n + 6) {
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
 

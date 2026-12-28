@@ -60,17 +60,17 @@ export type PlatformSummary = Platform & {
 };
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://portfolio-joao-pedro.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.joaopedro.tech";
 const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "5555999536991";
 const contactEmail =
   process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "joao.pedro.28.rocha@gmail.com";
 
 const whatsappMessage =
-  "Olá, João Pedro! Vim pelo seu portfólio e gostaria de conversar sobre um projeto de e-commerce.";
+  "Olá, João Pedro! Vim pelo seu portfólio e gostaria de conversar.";
 
 export const siteConfig = {
   name: "João Pedro",
-  role: "Desenvolvedor Front-end",
+  role: "Desenvolvedor Sênior de E-commerce",
   siteUrl,
   contactEmail,
   whatsappNumber,
@@ -83,24 +83,6 @@ export const navItems: NavItem[] = [
   { href: "/portfolio", label: "Portfólio" },
   { href: "/#contato", label: "Contato" },
 ];
-
-export const heroData = {
-  eyebrow: "Freelancer especializado em e-commerce",
-  lead:
-    "Front-end para e-commerce com foco em performance, conversão e operação sem retrabalho.",
-  support:
-    "Atuo há 8 anos desenvolvendo, refinando e publicando experiências de compra para marcas e agências que precisam de ritmo, clareza técnica e cuidado visual. Entro bem em sustentação, implementação, replatform e melhorias contínuas, tirando projetos do layout para produção com consistência.",
-  specialties: [
-    "Olist",
-    "Wake",
-    "Shopify",
-    "NuvemShop",
-    "Uappi",
-    "React e Next.js",
-    "Sustentação front-end",
-    "Melhorias contínuas",
-  ],
-};
 
 export const heroOrbitItems: HeroOrbitItem[] = [
   { label: "Olist", orbit: 2, angle: 4 },
@@ -149,14 +131,14 @@ const platformDefinitions: Platform[] = [
 
 export const metricItems: Metric[] = [
   {
-    value: 8,
+    value: 6,
     suffix: "+",
     label: "anos de experiência em e-commerce",
     caption:
       "Atuação em sustentação, implementação, redesign e evolução contínua de lojas virtuais.",
   },
   {
-    value: 50,
+    value: 28,
     label: "projetos publicados nesta seleção",
     caption:
       "Recorte real de lojas e landing pages entregues em parceria com agências de e-commerce.",
@@ -330,7 +312,7 @@ export const projects: Project[] = [
     kind: "landing-page",
     featuredOnHome: true,
     summary:
-      "Landing page em Shopify para a campanha Sem Pausa da Let Me Be, entregue em parceria com a Auaha.",
+      "Landing page em Shopify para a campanha Sem Pausa da Let Me Be, entregue em parceria com a Orbit.",
   },
   {
     slug: "crayons",

@@ -10,14 +10,13 @@ export function ContactSection() {
         <AnimatedReveal className={styles.contactPanel}>
           <div className={styles.contactTopline}>
             <span>05 / Contato</span>
-            <span>Projetos, sustentação e novas parcerias</span>
+            <span>E-commerce, tecnologia e carreira</span>
           </div>
           <div className={styles.contactCopy}>
-            <h2 className={styles.contactTitle}>Vamos colocar<br />algo bom no ar.</h2>
+            <h2 className={styles.contactTitle}>Vamos conversar<br />sobre <span className={styles.noBreak}>e-commerce.</span></h2>
             <p className={styles.contactText}>
-              Se existe um projeto para começar ou uma operação que precisa
-              evoluir, me conte o contexto. Eu respondo com clareza e sem roteiro
-              de venda.
+              Quer trocar uma ideia sobre lojas virtuais, plataformas ou algum
+              projeto daqui? Me chama no WhatsApp ou por e-mail.
             </p>
           </div>
           <div className={styles.contactActions}>

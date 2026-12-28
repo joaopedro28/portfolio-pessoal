@@ -15,7 +15,7 @@ export function HeroSection() {
 
         <div className={styles.heroGrid}>
           <AnimatedReveal className={styles.heroCopy} delay={80}>
-            <p className={styles.heroEyebrow}>Desenvolvimento front-end independente</p>
+            <p className={styles.heroEyebrow}>Desenvolvedor Sênior na Universo E-commerce</p>
             <h1 className={styles.heroTitle}>
               <span>Front—end</span>
               <span>para e—commerce</span>
@@ -80,6 +80,8 @@ export function HeroSection() {
           <span>Shopify</span>
           <span>Nuvemshop</span>
           <span>Wake</span>
+          <span>VTEX</span>
+          <span>Tray</span>
           <span>Uappi</span>
           <span>React / Next.js</span>
         </AnimatedReveal>

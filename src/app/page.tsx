@@ -14,7 +14,7 @@ export default function Home() {
     name: siteConfig.name,
     jobTitle: siteConfig.role,
     description:
-      "Desenvolvedor front-end com foco em e-commerce, performance, Shopify e interfaces escaláveis.",
+      "Desenvolvedor sênior na Universo E-commerce, com mais de seis anos de experiência em implantação, migração e evolução de lojas virtuais.",
     url: siteConfig.siteUrl,
     email: siteConfig.contactEmail,
     knowsAbout: [

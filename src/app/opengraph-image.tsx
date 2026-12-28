@@ -54,7 +54,7 @@ export default function OpenGraphImage() {
             João Pedro
           </div>
           <div style={{ fontSize: "34px", color: "#C9D5F1" }}>
-            Desenvolvedor Front-end para e-commerce
+            Desenvolvedor Sênior na Universo E-commerce
           </div>
           <div
             style={{
@@ -64,8 +64,7 @@ export default function OpenGraphImage() {
               color: "#93A4C8",
             }}
           >
-            React, Shopify, performance e interfaces sólidas para operações que
-            precisam evoluir continuamente.
+            Implantação, migração e evolução de lojas virtuais
           </div>
         </div>
       </div>

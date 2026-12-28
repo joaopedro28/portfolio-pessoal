@@ -25,11 +25,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: "João Pedro | Desenvolvedor Front-end",
+    default: "João Pedro | Desenvolvedor Sênior de E-commerce",
     template: "%s | João Pedro",
   },
   description:
-    "Portfólio pessoal de João Pedro, desenvolvedor front-end com 8 anos de experiência em e-commerce, React, Shopify e performance.",
+    "Desenvolvedor sênior na Universo E-commerce, com mais de seis anos de experiência em implantação, migração e evolução de lojas virtuais.",
   applicationName: "Portfólio João Pedro",
   authors: [{ name: "João Pedro" }],
   creator: "João Pedro",
@@ -51,9 +51,9 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: "/",
     siteName: "Portfólio João Pedro",
-    title: "João Pedro | Desenvolvedor Front-end",
+    title: "João Pedro | Desenvolvedor Sênior de E-commerce",
     description:
-      "Projetos, agências parceiras e contato de João Pedro, especialista em experiências front-end para e-commerce.",
+      "Desenvolvedor sênior na Universo E-commerce, com mais de seis anos de experiência em implantação, migração e evolução de lojas virtuais.",
     images: [
       {
         url: "/opengraph-image",
@@ -65,9 +65,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "João Pedro | Desenvolvedor Front-end",
+    title: "João Pedro | Desenvolvedor Sênior de E-commerce",
     description:
-      "Mais de 8 anos evoluindo operações de e-commerce com foco em performance, UX e escalabilidade.",
+      "Desenvolvedor sênior na Universo E-commerce, com mais de seis anos de experiência em implantação, migração e evolução de lojas virtuais.",
     images: ["/opengraph-image"],
   },
   robots: {

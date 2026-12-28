@@ -14,13 +14,15 @@ export function MetricsSection() {
           </div>
           <div className={styles.profileCopy}>
             <p>
-              Há oito anos transformo layouts, campanhas e necessidades de
-              operação em experiências de compra claras e confiáveis.
+              Trabalho com <span className={styles.noBreak}>e-commerce</span> há
+              mais de seis anos. Desde dezembro de 2026 sou desenvolvedor sênior
+              na Universo{" "}
+              <span className={styles.noBreak}>E-commerce</span>, na implantação,
+              na migração e na evolução de lojas virtuais.
             </p>
             <p>
-              Trabalho perto de agências e marcas, do refinamento visual à
-              publicação, com atenção especial a performance, responsividade e
-              manutenção.
+              Cuido da loja de ponta a ponta: tema e seções sob medida,
+              cadastros, SEO, integrações e a virada para produção.
             </p>
           </div>
 

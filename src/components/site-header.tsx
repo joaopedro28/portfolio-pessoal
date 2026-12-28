@@ -38,7 +38,7 @@ export function SiteHeader() {
           className={styles.siteHeaderAction}
         >
           <span className={styles.availabilityDot} aria-hidden="true" />
-          <span className={styles.siteHeaderActionText}>Disponível</span>
+          <span className={styles.siteHeaderActionText}>Contato</span>
           <span className={styles.siteHeaderActionIcon} aria-hidden="true">
             <WhatsAppIcon />
           </span>

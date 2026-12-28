@@ -137,7 +137,7 @@ export default async function PartnerPage({ params }: PartnerPageProps) {
                       rel="noopener noreferrer"
                       className={styles.buttonPrimary}
                     >
-                      Conversar sobre um projeto
+                      Falar comigo
                     </a>
                   </div>
                 </aside>
